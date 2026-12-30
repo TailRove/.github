@@ -23,3 +23,5 @@ brew install --cask tailrove/tap/tailrove
 ```
 
 TailRove is an independent, open-source viewer. The other Mac runs TailRemote Server separately.
+
+[Mac source](https://github.com/TailRove/TailRove) · [Release notes](https://github.com/TailRove/TailRove/releases) · [Website source](https://github.com/TailRove/website)
